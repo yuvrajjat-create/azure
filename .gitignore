@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local files
+.env
+uploads/
+.vscode/
+.DS_Store
+
+# Azurite local storage files
+__azurite_db_*.json
+__blobstorage__/
